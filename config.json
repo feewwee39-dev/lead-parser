@@ -1,0 +1,73 @@
+{
+  "source": "2gis",
+  "tasks": [
+    {
+      "city": "Москва",
+      "category": "маникюрный салон",
+      "min_cards": 50
+    },
+    {
+      "city": "Санкт-Петербург",
+      "category": "барбершоп",
+      "min_cards": 30
+    },
+    {
+      "city": "Новосибирск",
+      "category": "массаж",
+      "min_cards": 20
+    }
+  ],
+  "rating_filter": {
+    "min": 3.0,
+    "max": 4.0
+  },
+  "filters": {
+    "exclude_has_booking": true,
+    "require_messenger": true
+  },
+  "pain_point_keywords": [
+    "запись",
+    "записаться",
+    "перепутали",
+    "отменили",
+    "не ответили",
+    "не дозвониться",
+    "долго ждала",
+    "долго ждал",
+    "ждала",
+    "ждал",
+    "опоздали",
+    "перенесли",
+    "забыли",
+    "не предупредили",
+    "нагрубили",
+    "хамство",
+    "грубо",
+    "обман",
+    "обманули",
+    "директ",
+    "вотсап",
+    "whatsapp",
+    "telegram",
+    "телеграм"
+  ],
+  "reviews_per_card": 15,
+  "output": {
+    "businesses_csv": "output/businesses.csv",
+    "reviews_csv": "output/reviews.csv"
+  },
+  "browser": {
+    "headless": true,
+    "slow_mo_ms": 0
+  },
+  "delays": {
+    "between_cards_min_sec": 3,
+    "between_cards_max_sec": 7,
+    "between_tasks_min_sec": 20,
+    "between_tasks_max_sec": 40
+  },
+  "retry": {
+    "max_attempts": 3,
+    "backoff_factor": 2
+  }
+}

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Output / данные (могут содержать реальные контакты)
+output/
+*.csv
+
+# Debug-файлы от playwright
+debug_*.html
+debug_*.png
+
+# IDE / Claude Code
+.claude/
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
